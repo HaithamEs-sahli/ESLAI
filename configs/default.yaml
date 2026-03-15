@@ -1,0 +1,23 @@
+seed: 42
+n_steps: 1800
+train_ratio: 0.8
+
+data_source: yahoo
+ticker: AAPL
+start_date: "2018-01-01"
+end_date: "2025-01-01"
+interval: 1d
+
+initial_cash: 10000
+fee_bps: 5.0
+
+paper_fee_bps: 5.0
+paper_slippage_bps: 2.0
+paper_spread_bps: 1.0
+paper_max_position_abs: 1.0
+paper_max_daily_loss_pct: 2.0
+paper_max_drawdown_pct: 20.0
+
+gamma: 0.99
+lr: 0.001
+batch_size: 64
